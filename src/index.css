@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+/* Liquid Gradient Animation */
+@keyframes liquidGradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.liquid-text {
+  background: linear-gradient(
+    -45deg,
+    #06b6d4,
+    #3b82f6,
+    #9333ea,
+    #06b6d4
+  );
+  background-size: 300% 300%;
+  animation: liquidGradient 6s ease infinite;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
