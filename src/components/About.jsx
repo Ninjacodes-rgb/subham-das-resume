@@ -12,17 +12,17 @@ export default function About() {
           whileInView={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8 }}
           viewport={{ once: true }}
-          className="text-4xl font-bold mb-6 bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent"
+          className="text-4xl font-bold mb-8 liquid-text"
         >
           Summary
         </Motion.h2>
 
-        <Motion.p
+        <Motion.div
           initial={{ opacity: 0 }}
           whileInView={{ opacity: 1 }}
           transition={{ delay: 0.5 }}
           viewport={{ once: true }}
-          className="text-gray-300 text-lg leading-relaxed"
+          className="glass-panel p-8 rounded-2xl text-gray-200 text-lg leading-relaxed shadow-xl"
         >
           <Typewriter
             words={[
@@ -34,7 +34,7 @@ export default function About() {
             deleteSpeed={0}
             delaySpeed={1000}
           />
-        </Motion.p>
+        </Motion.div>
 
       </div>
 
@@ -53,9 +53,9 @@ export default function About() {
         <Motion.div
           animate={{ y: [0, 10, 0] }}
           transition={{ duration: 1.5, repeat: Infinity }}
-          className="w-6 h-10 border-2 border-gray-400 rounded-full flex justify-center"
+          className="w-6 h-10 border-2 border-steel-bright rounded-full flex justify-center shadow-[0_0_10px_rgba(141,160,182,0.3)]"
         >
-          <div className="w-1.5 h-3 bg-cyan-400 rounded-full mt-2"></div>
+          <div className="w-1.5 h-3 bg-krypton-blue rounded-full mt-2"></div>
         </Motion.div>
       </Motion.div>
 

@@ -21,7 +21,7 @@ export default function Hero() {
 
       {/* Cursor Glow */}
       <div
-        className="pointer-events-none fixed w-72 h-72 bg-cyan-500/20 rounded-full blur-3xl transition-transform duration-150"
+        className="pointer-events-none fixed w-72 h-72 bg-cape-red/20 rounded-full blur-3xl transition-transform duration-150"
         style={{
           transform: `translate(${position.x - 0}px, ${position.y - 0}px)`
         }}
@@ -59,7 +59,7 @@ export default function Hero() {
     href="https://github.com/Ninjacodes-rgb"
     target="_blank"
     rel="noopener noreferrer"
-    className="hover:scale-125 transition duration-300 text-gray-300 hover:text-cyan-400"
+    className="hover:scale-125 transition duration-300 text-gray-300 hover:text-sun-gold hover:drop-shadow-[0_0_10px_rgba(242,169,0,0.8)]"
   >
     <Github size={32} />
   </a>
@@ -68,14 +68,14 @@ export default function Hero() {
     href="https://www.linkedin.com/in/subham-das-254454371/"
     target="_blank"
     rel="noopener noreferrer"
-    className="hover:scale-125 transition duration-300 text-gray-300 hover:text-cyan-400"
+    className="hover:scale-125 transition duration-300 text-gray-300 hover:text-krypton-blue-light hover:drop-shadow-[0_0_10px_rgba(0,45,114,0.8)]"
   >
     <Linkedin size={32} />
   </a>
 
   <a
     href="mailto:subhamd3005@gmail.com"
-    className="hover:scale-125 transition duration-300 text-gray-300 hover:text-cyan-400"
+    className="hover:scale-125 transition duration-300 text-gray-300 hover:text-cape-red hover:drop-shadow-[0_0_10px_rgba(200,16,46,0.8)]"
   >
     <Mail size={32} />
   </a>
@@ -83,16 +83,16 @@ export default function Hero() {
 {/* Scroll Indicator */}
 <div className="absolute bottom-10 flex flex-col items-center">
   
-  <span className="text-gray-400 text-sm mb-2 tracking-widest">
+  <span className="text-gray-400 text-sm mb-2 tracking-widest font-bold">
     SCROLL
   </span>
 
   <Motion.div
     animate={{ y: [0, 10, 0] }}
     transition={{ duration: 1.5, repeat: Infinity }}
-    className="w-6 h-10 border-2 border-gray-400 rounded-full flex justify-center"
+    className="w-6 h-10 border-2 border-steel-bright rounded-full flex justify-center shadow-[0_0_10px_rgba(141,160,182,0.3)]"
   >
-    <div className="w-1.5 h-3 bg-cyan-400 rounded-full mt-2"></div>
+    <div className="w-1.5 h-3 bg-cape-red rounded-full mt-2"></div>
   </Motion.div>
 
 </div>

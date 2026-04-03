@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-/* Liquid Gradient Animation */
+/* Superman Metallic Gradient Animation */
 @keyframes liquidGradient {
   0% { background-position: 0% 50%; }
   50% { background-position: 100% 50%; }
@@ -10,13 +10,39 @@
 .liquid-text {
   background: linear-gradient(
     -45deg,
-    #06b6d4,
-    #3b82f6,
-    #9333ea,
-    #06b6d4
+    #C8102E, /* Cape Red */
+    #F2A900, /* Sun Gold */
+    #002D72, /* Krypton Blue */
+    #8da0b6  /* Steel Bright */
   );
   background-size: 300% 300%;
   animation: liquidGradient 6s ease infinite;
   -webkit-background-clip: text;
+  background-clip: text;
   -webkit-text-fill-color: transparent;
+}
+
+/* Metallic Text Utilities */
+.text-metallic {
+  background: linear-gradient(to bottom, #ffffff, #a8b3c4);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Glassmorphism Metallic Cards */
+.glass-panel {
+  background: rgba(42, 52, 65, 0.4);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(141, 160, 182, 0.2);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+}
+
+.glass-panel-hover:hover {
+  background: rgba(0, 45, 114, 0.3); /* Krypton Blue tint on hover */
+  border-color: rgba(200, 16, 46, 0.6); /* Cape Red border on hover */
+  transform: translateY(-5px);
+  box-shadow: 0 12px 40px 0 rgba(0, 45, 114, 0.4), inset 0 1px 0 rgba(255, 255, 255, 0.2);
+  transition: all 0.3s ease;
 }

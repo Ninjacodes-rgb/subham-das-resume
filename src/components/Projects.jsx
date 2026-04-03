@@ -19,7 +19,7 @@ export default function Projects() {
 
   return (
     <section className="min-h-screen flex flex-col items-center justify-center px-6 py-24 space-y-8">
-      <h2 className="text-4xl font-bold mb-12 bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent">
+      <h2 className="text-4xl font-bold mb-12 liquid-text">
         Projects
       </h2>
 
@@ -31,8 +31,8 @@ export default function Projects() {
           rel="noopener noreferrer"
           className="block"
         >
-          <div className="bg-white/5 backdrop-blur-lg p-8 rounded-xl border border-cyan-400/20 max-w-2xl text-center hover:scale-110 transition duration-300">
-            <h3 className="text-2xl font-semibold mb-4">{proj.title}</h3>
+          <div className="glass-panel glass-panel-hover p-8 rounded-xl max-w-2xl text-center">
+            <h3 className="text-2xl font-semibold mb-4 text-metallic">{proj.title}</h3>
             <p className="text-gray-300">{proj.description}</p>
           </div>
         </a>

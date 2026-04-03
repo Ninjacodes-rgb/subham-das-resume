@@ -18,7 +18,7 @@ export default function Skills() {
         whileInView={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.8 }}
         viewport={{ once: true }}
-        className="text-4xl font-bold mb-12 bg-gradient-to-r from-cyan-400 to-blue-500 bg-clip-text text-transparent"
+        className="text-4xl font-bold mb-12 liquid-text"
       >
         Skills
       </Motion.h2>
@@ -32,11 +32,9 @@ export default function Skills() {
             whileInView={{ opacity: 1, y: 0 }}
             transition={{ delay: index * 0.1 }}
             viewport={{ once: true }}
-            className="bg-white/5 backdrop-blur-lg border border-cyan-400/20 rounded-xl px-8 py-6 text-center 
-                       hover:scale-110 hover:border-cyan-400 hover:shadow-[0_0_20px_rgba(6,182,212,0.4)]
-                       transition duration-300"
+            className="glass-panel glass-panel-hover rounded-xl px-8 py-6 text-center"
           >
-            <p className="text-lg text-white">{skill}</p>
+            <p className="text-lg font-semibold text-metallic">{skill}</p>
           </Motion.div>
         ))}
       </div>
@@ -56,9 +54,9 @@ export default function Skills() {
         <Motion.div
           animate={{ y: [0, 10, 0] }}
           transition={{ duration: 1.5, repeat: Infinity }}
-          className="w-6 h-10 border-2 border-gray-400 rounded-full flex justify-center"
+          className="w-6 h-10 border-2 border-steel-bright rounded-full flex justify-center shadow-[0_0_10px_rgba(141,160,182,0.3)]"
         >
-          <div className="w-1.5 h-3 bg-cyan-400 rounded-full mt-2"></div>
+          <div className="w-1.5 h-3 bg-sun-gold rounded-full mt-2"></div>
         </Motion.div>
       </Motion.div>
 
